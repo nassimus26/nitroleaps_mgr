@@ -1,0 +1,3 @@
+1660d6773ce777f4bc624769ef1493775c4f662e51aaf0debb0b03b82441d9cc  NitroLeaps-linux-x86_64.zip
+52424b83946f4c7c49cda77fabbb2c277ece3662e8d05cb6590b29acfc4a494b  NitroLeaps-macos-arm64.zip
+b48fbe04f67d94ed824a04721e6ff8777ddce35695376215fc090da2f3f9ff29  NitroLeaps-windows-x86_64.zip
